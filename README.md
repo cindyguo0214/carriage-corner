@@ -4,6 +4,12 @@
 
 🚃 **線上試玩：<https://cindyguo0214.github.io/carriage-corner/>**（免下載、免註冊；目前是離線單機版，見[正式網址](#正式網址github-pages-單機版)）
 
+![車廂裡：靠窗的長椅、車窗上的霧氣留言、窗外流過的高架城市](docs/screenshots/carriage.png)
+
+| 月台候車 | 夜間車廂 | 閘門：設定角色 |
+|---|---|---|
+| ![茶山站月台，列車進站開門，乘客在長椅與月台門前候車](docs/screenshots/platform.png) | ![夜間的車廂，窗外是點著燈的城市與月亮](docs/screenshots/carriage-night.png) | ![閘門第一步：填名字、選角色外觀與穿搭，左上有角色預覽車票](docs/screenshots/gate.png) |
+
 ## 目前進度：M0 技術驗證 ＋ M2 多人連線 ＋ M3 車票 ＋ 月台與車廂移動 ＋ 像素角色、情境音樂、轉乘指引
 
 **月台 ⇄ 車廂（docs/PRD.md 第 15 章）**
@@ -166,5 +172,12 @@ apps/server/       即時伺服器（Node.js + Socket.io + Zod）
 packages/shared/   前後端共用：協定型別、虛構路網、就座規則、語錄、文字工具
 docs/PRD.md        開發規格書
 docs/art/          角色素材的放大預覽
+docs/screenshots/  README 用的遊戲畫面（1280×720）
 .github/workflows/ CI 與 GitHub Pages 部署
 ```
+
+## 授權
+
+程式碼以 [MIT License](LICENSE) 釋出。
+
+例外：`apps/web/src/assets/music/` 的四首情境音樂是 YouTube 音效庫的曲目，著作權屬於原作者，依該音效庫的條款使用，不在 MIT 授權範圍內；要重新散布或用在其他專案，請自行確認授權。
